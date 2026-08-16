@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="758" height="1024" viewBox="0 0 758 1024">
+  <rect width="758" height="1024" fill="#fff"/>
+  <g fill="#111" font-family="sans-serif">
+    <text x="379" y="75" font-size="31" text-anchor="middle" letter-spacing="2">SHINE, BABY, SHINE</text>
+    <text x="379" y="111" font-size="18" text-anchor="middle" fill="#555">2026-08-17</text>
+    <rect x="42" y="137" width="674" height="2"/>
+
+    <text x="42" y="205" font-size="31">Singapore</text>
+    <text x="42" y="250" font-size="23">SUNRISE 07:04     SUNSET 19:14</text>
+    <text x="42" y="288" font-size="18" fill="#444">SOLAR TIME = CIVIL TIME - 1h 09m</text>
+    <text x="42" y="321" font-size="18" fill="#666">SOLAR NOON 13:09     DAY 12h 09m</text>
+    <rect x="42" y="366" width="674" height="1" fill="#bbb"/>
+
+    <text x="42" y="436" font-size="31">Paris</text>
+    <text x="42" y="481" font-size="23">SUNRISE 06:46     SUNSET 21:02</text>
+    <text x="42" y="519" font-size="18" fill="#444">SOLAR TIME = CIVIL TIME - 1h 55m</text>
+    <text x="42" y="552" font-size="18" fill="#666">SOLAR NOON 13:55     DAY 14h 16m</text>
+
+    <text x="379" y="988" font-size="13" text-anchor="middle" fill="#777" letter-spacing="1">DAILY VALUES · DEVICE CALENDAR DATE</text>
+  </g>
+</svg>
